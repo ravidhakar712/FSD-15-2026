@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<header>
+    <button> <a href="list.html">List Page</a> </button> 
+    <button> <a href="index.html">Index Page</a> </button>
+    <button> <a href="blockInline.html">Block & Inline Page</a> </button>
+    <button> <a href="form.html">Form Page</a> </button>
+</header>
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        table,th,td {
+            border: 3px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <table>  <!-- border="1" cellspacing="2" cellpadding="10"> it is used to create a table in HTMLß. The "border" attribute specifies the width of the border around the table, the "cellspacing" attribute specifies the space between cells, and the "cellpadding" attribute specifies the space between the cell content and the cell border. In this case, the table will have a border of 1 pixel, no space between cells, and a padding of 10 pixels inside each cell. -->
+        <caption style="border: 3px solid black;">Student Information</caption> <!-- it is used to provide a caption or title for the table. The caption is typically displayed above the table and helps to describe the content of the table. In this case, the caption "Student Information" indicates that the table contains information about students. -->
+        <tr>
+            <th colspan="2">Full Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>First Name</td>
+            <td>Last Name</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Ravi</td>
+            <td>Dhakad</td>
+            <td>25</td>
+            <td>Noida</td>
+        </tr>
+        <tr>
+            <!-- <td>Ravi</td> -->
+            <td>Kirar</td>
+            <td>20</td>
+            <td>Delhi</td>
+        </tr>
+        <tr>
+            <td>Rahul</td>
+            <td>Pal</td>
+            <td>30</td>
+            <td>Mumbai</td>
+        </tr>
+        <tr>
+            <td>Anjali</td>
+            <td> Singh</td>
+            <td>28</td>
+            <td>Bangalore</td>
+        </tr>
+    </table>
+    <div align="center"> <!-- it is used to center-align the content within the div element. The "align" attribute is deprecated in HTML5, and it is recommended to use CSS for styling instead. However, in this case, it will still work to center the content horizontally within the div. -->
+        hello world
+    </div>
+</body>
+</html>
