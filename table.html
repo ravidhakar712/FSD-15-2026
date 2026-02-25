@@ -22,15 +22,15 @@
 </head>
 <body>
     <table>  <!-- border="1" cellspacing="2" cellpadding="10"> it is used to create a table in HTMLß. The "border" attribute specifies the width of the border around the table, the "cellspacing" attribute specifies the space between cells, and the "cellpadding" attribute specifies the space between the cell content and the cell border. In this case, the table will have a border of 1 pixel, no space between cells, and a padding of 10 pixels inside each cell. -->
-        <caption style="border: 3px solid black;">Student Information</caption> <!-- it is used to provide a caption or title for the table. The caption is typically displayed above the table and helps to describe the content of the table. In this case, the caption "Student Information" indicates that the table contains information about students. -->
+        <h2 style="border: 3px solid black; width: 31%;">Student Information</h2> <!-- it is used to provide a caption or title for the table. The caption is typically displayed above the table and helps to describe the content of the table. In this case, the caption "Student Information" indicates that the table contains information about students. -->
         <tr>
             <th colspan="2">Full Name</th>
-            <th>Age</th>
-            <th>City</th>
+            <th rowspan="2">Age</th>
+            <th rowspan="2">City</th>
         </tr>
         <tr>
-            <td>First Name</td>
-            <td>Last Name</td>
+            <th>First Name</th>
+            <th>Last Name</th>
         </tr>
         <tr>
             <td rowspan="2">Ravi</td>
